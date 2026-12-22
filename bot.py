@@ -62,7 +62,7 @@ def parse_deadline(raw):
 
 
 def fmt_qty(qty):
-    text = f"{qty:.10f}".rstrip("0").rstrip(".")
+    text = f"{qty:.8f}".rstrip("0").rstrip(".")
     return text if text else "0"
 
 
